@@ -35,35 +35,38 @@ The goal is not to replace professional lighting consoles, but to create an affo
 
 ![Wiring diagram](https://fallen.hackclub.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTM2LCJwdXIiOiJibG9iX2lkIn19--c7bbd6fb6c85af42c560a0e015978782eb94ab24/image.png)
 
-## BOM
-| Article                                           | Prix d'origine | Prix converti (USD) |
-| ------------------------------------------------- | -------------- | ------------------- |
-| Écran tactile 15,6 pouces                         | 98,99 €        | 108,64 $            |
-| Condensateurs 10V 100uF (40 pcs)                  | 1,95 $         | 1,95 $              |
-| Condensateurs 100nF                               | 2,04 $         | 2,04 $              |
-| Condensateurs 1uF                                 | 1,29 $         | 1,29 $              |
-| Condensateurs 16V 10uF                            | 1,02 $         | 1,02 $              |
-| Bornier KF128 5 broches                           | 2,83 $         | 2,83 $              |
-| Bornier KF128 3 broches                           | 2,21 $         | 2,21 $              |
-| Bornier KF128 2 broches                           | 1,70 $         | 1,70 $              |
-| Barrettes 1x20 pins (10 pcs)                      | 1,18 $         | 1,18 $              |
-| Barrettes 1x2 pins (20 pcs)                       | 0,56 $         | 0,56 $              |
-| Résistances 10k ohms                              | 1,31 $         | 1,31 $              |
-| Résistances 220 ohms                              | 1,25 $         | 1,25 $              |
-| Résistances 4,7k ohms                             | 1,28 $         | 1,28 $              |
-| Résistances 0,2 ohm                               | 1,74 $         | 1,74 $              |
-| CD74HC4067E                                       | 15,24 $        | 15,24 $             |
-| DRV8833PWPR                                       | 5,00 $         | 5,00 $              |
-| MAX485EPA (10 pcs)                                | 2,13 $         | 2,13 $              |
-| 6N137 DIP-8 (10 pcs)                              | 3,31 $         | 3,31 $              |
-| Filament PLA Geeetech 2 kg                        | 24,99 $        | 24,99 $             |
-| Switches Cherry MX                                | 21,65 $        | 21,65 $             |
-| Fader motorisé BEHRINGER X32 B10K                 | 22,20 $        | 22,20 $             |
-| Poignée 20 mm (5 pcs)                             | 3,65 $         | 3,65 $              |
-| Station d'accueil MOKiN 9-en-1                    | 36,09 €        | 39,58 $             |
-| Fabrication PCB JLCPCB (estimation, frais inclus) | 30,00 $        | 30,00 $             |
-| Fil électrique rouge                              | 4,51 $         | 4,51 $              |
-| Fil électrique noir                               | 4,51 $         | 4,51 $              |
-| Fil à souder sans plomb 40 g                      | 8,29 $         | 8,29 $              |
-| Frais divers estimés                              | 80,00 €        | 87,80 $             |
-| **TOTAL**                                         |                | **401,89 $**        |
+# Bill of Materials (BOM)
+
+| Item | Original Price | Converted Price (USD) |
+|---|---:|---:|
+| 15.6-inch Touchscreen | €98.99 | $108.64 |
+| 10V 100µF Capacitors (40 pcs) | $1.95 | $1.95 |
+| 100nF Capacitors | $2.04 | $2.04 |
+| 1µF Capacitors | $1.29 | $1.29 |
+| 16V 10µF Capacitors | $1.02 | $1.02 |
+| KF128 5-pin Terminal Block | $2.83 | $2.83 |
+| KF128 3-pin Terminal Block | $2.21 | $2.21 |
+| KF128 2-pin Terminal Block | $1.70 | $1.70 |
+| 1×20 Pin Headers (10 pcs) | $1.18 | $1.18 |
+| 1×2 Pin Headers (20 pcs) | $0.56 | $0.56 |
+| 10kΩ Resistors | $1.31 | $1.31 |
+| 220Ω Resistors | $1.25 | $1.25 |
+| 4.7kΩ Resistors | $1.28 | $1.28 |
+| 0.2Ω Resistors | $1.74 | $1.74 |
+| CD74HC4067E Analog Multiplexer | $15.24 | $15.24 |
+| DRV8833PWPR Motor Driver | $5.00 | $5.00 |
+| MAX485EPA Transceiver (10 pcs) | $2.13 | $2.13 |
+| 6N137 DIP-8 Optocouplers (10 pcs) | $3.31 | $3.31 |
+| Geeetech PLA Filament (2 kg) | $24.99 | $24.99 |
+| Cherry MX Mechanical Switches | $21.65 | $21.65 |
+| BEHRINGER X32 B10K Motorized Fader | $22.20 | $22.20 |
+| 20mm Handles (5 pcs) | $3.65 | $3.65 |
+| MOKiN 9-in-1 Docking Station | €36.09 | $39.61 |
+| JLCPCB PCB Manufacturing (Estimated, Including Shipping) | $30.00 | $30.00 |
+| Red Electrical Wire | $4.51 | $4.51 |
+| Black Electrical Wire | $4.51 | $4.51 |
+| Lead-Free Solder Wire (40 g) | $8.29 | $8.29 |
+| 1N4148 Switching Diodes | $1.68 | $1.68 |
+| 74HC165 Shift Register | $2.58 | $2.58 |
+| Miscellaneous Estimated Expenses | €80.00 | $87.80 |
+| **GRAND TOTAL** | | **$406.15** |
